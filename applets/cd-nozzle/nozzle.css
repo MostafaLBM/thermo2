@@ -1,0 +1,52 @@
+.selector-label{display:block;margin:17px 0 7px;font-size:12px;font-weight:650}
+.preset-toggle{display:flex;align-items:center;gap:9px;margin-top:14px;font-size:13px;min-height:32px;cursor:pointer}
+.preset-toggle input{width:20px;height:20px;accent-color:var(--teal)}
+.scenario-details{font-size:12px;border-bottom:1px solid var(--border);padding-bottom:14px}
+.scenario-details summary{cursor:pointer;min-height:30px;color:var(--teal)}
+.scenario-details p{margin:8px 0;color:var(--muted)}
+.scenario-details ul{margin:8px 0;padding-left:18px;color:var(--muted)}
+.nozzle .number-wrap input{width:90px}
+.nozzle .number-wrap small{width:36px}
+.nozzle .control label{max-width:150px}
+.nozzle .control{margin:16px 0}
+.nozzle .tag{max-width:240px;white-space:normal}
+.nozzle .controls select{min-height:44px}
+.nozzle input[type=number]{font-variant-numeric:tabular-nums}
+.state-group{border:0;border-top:1px solid var(--border);margin:18px 0 0;padding:14px 0 0;min-width:0}
+.state-group legend{padding:0 8px 0 0;font-size:14px;font-weight:700;color:var(--ink)}
+.nozzle .controls .option label{font-weight:550;font-size:13px}
+.nozzle .controls .option{margin-top:16px;padding-top:12px}
+.nozzle .controls .option+.option{border-top:0;margin-top:0;padding-top:0}
+.cursor-readout{min-height:20px;font-variant-numeric:tabular-nums}
+.chart-scroll{overflow-x:auto}
+.chart-scroll svg{display:block;width:100%;height:auto;user-select:none;-webkit-user-select:none}
+.chart-scroll:focus-visible{outline:3px solid #bb8c33;outline-offset:3px}
+.nozzle svg .wall{fill:none;stroke:#19363d;stroke-width:3;stroke-linecap:round}
+.nozzle svg .lbl{font-size:10.5px;fill:#46635b}
+.nozzle svg .wave{fill:none;stroke:#19363d;stroke-width:2.6;stroke-linecap:round}
+.nozzle svg .wave-thin{fill:none;stroke:#19363d;stroke-width:1.2;opacity:.65}
+.nozzle svg .wave-sketch{fill:none;stroke:#19363d;stroke-width:1.4;stroke-dasharray:5 4;opacity:.7}
+.nozzle svg .curve-p{fill:none;stroke:#176c67;stroke-width:2.4}
+.nozzle svg .curve-v{fill:none;stroke:#c15a2c;stroke-width:2.4}
+.nozzle svg .curve-m{fill:none;stroke:#7953a0;stroke-width:2.4}
+.nozzle svg .ref{stroke:#56746c;stroke-width:1.2;stroke-dasharray:4 4;fill:none}
+.nozzle svg .shock-mark{stroke:#19363d;stroke-width:3.2}
+tr.current td{background:#eaf3ef;font-weight:650}
+.nozzle .metrics strong{font-variant-numeric:tabular-nums}
+@media screen and (min-width:701px){
+ .nozzle .course-back{margin-bottom:2px}
+ .nozzle .course-back a{min-height:26px}
+ .nozzle header{margin-bottom:8px;gap:12px}
+ .nozzle header>div{display:flex;align-items:baseline;gap:6px 16px;flex-wrap:wrap}
+ .nozzle header .eyebrow{display:none}
+ .nozzle h1{font-size:26px;line-height:1.15;margin:0;letter-spacing:-.02em}
+ .nozzle .intro{font-size:13px}
+ .nozzle header .reset{min-height:34px;padding:5px 14px;font-size:13px}
+ .nozzle .metrics{padding:7px 0;margin-bottom:10px}
+ .nozzle .metrics>div{flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:0 10px;padding:0 20px}
+ .nozzle .metrics span{font-size:12px}
+ .nozzle .metrics strong{font-size:21px;line-height:1.25}
+ .nozzle .metrics small{font-size:11px}
+}
+@media(max-width:900px){.nozzle .number-wrap input{width:80px}.nozzle .control label{max-width:115px}.nozzle h1{font-size:44px}}
+@media(max-width:700px){.nozzle h1{font-size:34px}.nozzle header{flex-wrap:wrap}.nozzle .number-wrap input{width:105px;font-size:16px}.nozzle .control label{max-width:none}.nozzle .chart-scroll svg{min-width:640px}.nozzle .controls select{font-size:16px}.nozzle .metrics strong{font-size:25px}}
