@@ -1,0 +1,59 @@
+.selector-label{display:block;margin:17px 0 7px;font-size:12px;font-weight:650}
+.preset-toggle{display:flex;align-items:center;gap:9px;margin-top:14px;font-size:13px;min-height:32px;cursor:pointer}
+.preset-toggle input{width:20px;height:20px;accent-color:var(--teal)}
+.scenario-details{font-size:12px;border-bottom:1px solid var(--border);padding-bottom:14px}
+.scenario-details summary{cursor:pointer;min-height:30px;color:var(--teal)}
+.scenario-details p{margin:8px 0;color:var(--muted)}
+.scenario-details ul{margin:8px 0;padding-left:18px;color:var(--muted)}
+.flame .number-wrap input{width:90px}
+.flame .number-wrap small{width:36px}
+.flame .control label{max-width:150px}
+.flame .control{margin:16px 0}
+.flame .tag{max-width:240px;white-space:normal}
+.flame .controls select{min-height:44px;width:100%}
+.flame input[type=number]{font-variant-numeric:tabular-nums}
+.state-group{border:0;border-top:1px solid var(--border);margin:18px 0 0;padding:14px 0 0;min-width:0}
+.state-group legend{padding:0 8px 0 0;font-size:14px;font-weight:700;color:var(--ink)}
+.state-group .selector-label:first-of-type{margin-top:6px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}
+.pick.three{grid-template-columns:repeat(3,1fr)}
+.pick button{min-height:44px;border:1px solid var(--border);border-radius:6px;background:var(--white);color:var(--ink);font:650 13px system-ui;cursor:pointer;text-align:left;padding:6px 8px;line-height:1.25}
+.pick button small{display:block;font-weight:400;font-size:11px;color:var(--muted)}
+.pick button[aria-checked=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.pick button[aria-checked=true] small{color:#d9ece9}
+.pick.three button{font-size:12.5px}
+.cursor-readout{min-height:20px;font-variant-numeric:tabular-nums}
+.chart-scroll{overflow-x:auto}
+.chart-scroll svg{display:block;width:100%;height:auto;user-select:none;-webkit-user-select:none}
+.chart-scroll:focus-visible{outline:3px solid #bb8c33;outline-offset:3px}
+.flame svg .curve{fill:none;stroke:#c15a2c;stroke-width:3;stroke-linejoin:round}
+.flame svg .curve-alt{fill:none;stroke:#56746c;stroke-width:2;stroke-dasharray:6 5}
+.flame svg .lbl{font-size:11px;fill:#46635b}
+.flame svg .lbl-b{font-size:11px;fill:#19363d;font-weight:700}
+.flame svg .rich{fill:#fbefe4}
+.flame svg .lean{fill:#eef4f1}
+.flame svg .marker{fill:#fffefa;stroke:#19363d;stroke-width:2.5}
+.rxn{font-size:18px;line-height:1.9;padding:12px 16px;background:#f3f6f1;border:1px solid var(--border);border-radius:8px;overflow-x:auto;white-space:nowrap;margin:6px 0 14px}
+.rxn sub{font-size:.68em;line-height:0}
+.rxn .arrow{padding:0 .5em;color:var(--teal);font-weight:700}
+.rxn .plus{padding:0 .3em;color:var(--muted)}
+.rxn .st{font-size:.62em;color:var(--muted);margin-left:1px}
+.rxn small{display:block;font-size:12px;color:var(--muted);line-height:1.5;white-space:normal}
+.flame .metrics strong{font-variant-numeric:tabular-nums}
+@media screen and (min-width:701px){
+ .flame .course-back{margin-bottom:2px}
+ .flame .course-back a{min-height:26px}
+ .flame header{margin-bottom:8px;gap:12px}
+ .flame header>div{display:flex;align-items:baseline;gap:6px 16px;flex-wrap:wrap}
+ .flame header .eyebrow{display:none}
+ .flame h1{font-size:26px;line-height:1.15;margin:0;letter-spacing:-.02em}
+ .flame .intro{font-size:13px}
+ .flame header .reset{min-height:34px;padding:5px 14px;font-size:13px}
+ .flame .metrics{padding:7px 0;margin-bottom:10px}
+ .flame .metrics>div{flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:0 10px;padding:0 20px}
+ .flame .metrics span{font-size:12px}
+ .flame .metrics strong{font-size:21px;line-height:1.25}
+ .flame .metrics small{font-size:11px}
+}
+@media(max-width:900px){.flame .number-wrap input{width:80px}.flame .control label{max-width:115px}.flame h1{font-size:44px}}
+@media(max-width:700px){.flame h1{font-size:34px}.flame header{flex-wrap:wrap}.flame .number-wrap input{width:105px;font-size:16px}.flame .control label{max-width:none}.flame .chart-scroll svg{min-width:640px}.flame .controls select{font-size:16px}.flame .metrics strong{font-size:25px}.rxn{font-size:16px}}
